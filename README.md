@@ -1,7 +1,5 @@
 # Experiment 2 – UDP Client–Server Application
 
-This repository contains the UDP server and client programs from the Computer Networks Laboratory manual.
-
 ## Files
 - `udp_server.py` – Receives UDP messages and sends an acknowledgement.
 - `udp_client.py` – Sends messages to the server and displays its response.
