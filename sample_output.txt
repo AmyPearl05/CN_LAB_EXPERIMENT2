@@ -1,17 +1,19 @@
-Sample Output (as provided in the lab manual)
+Verified execution output captured by running udp_server.py and udp_client.py locally.
 
-Server Window
+UDP Server terminal:
 UDP Server is running...
 Waiting for client messages...
 Client: Hello Server
-Client Address: ('127.0.0.1', 54321)
+Client Address: ('127.0.0.1', 56738)
 Client: Player 1 moved to position 10, 20
-Client Address: ('127.0.0.1', 54321)
+Client Address: ('127.0.0.1', 56738)
 
-Client Window
+UDP Client terminal:
 UDP Client Started
 Enter message (exit to quit): Hello Server
 Server Response: Message received by UDP Server
 Enter message (exit to quit): Player 1 moved to position 10, 20
 Server Response: Message received by UDP Server
 Enter message (exit to quit): exit
+
+Exit status: 0
